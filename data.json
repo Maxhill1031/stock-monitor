@@ -1,5 +1,5 @@
 {
-    "update_time": "2026-11-30 11:58:58",
+    "update_time": "2026-11-30 17:44:05",
     "disposal_stocks": [
         {
             "market": "上市",
@@ -11,8 +11,8 @@
             "level": "5分盤",
             "end_date": "115/11/30",
             "countdown": 0,
-            "price": 5135.0,
-            "change": 5.12
+            "price": 5210.0,
+            "change": 6.65
         },
         {
             "market": "上市",
@@ -50,8 +50,8 @@
             "level": "5分盤",
             "end_date": "115/11/30",
             "countdown": 0,
-            "price": 212.0,
-            "change": 9.56
+            "price": 212.5,
+            "change": 9.82
         },
         {
             "market": "上市",
@@ -63,8 +63,8 @@
             "level": "5分盤",
             "end_date": "115/11/30",
             "countdown": 0,
-            "price": 306.5,
-            "change": 9.66
+            "price": 307.0,
+            "change": 9.84
         },
         {
             "market": "上市",
@@ -94,6 +94,19 @@
         },
         {
             "market": "上櫃",
+            "code": "5013",
+            "name": "強新",
+            "publish_date": "",
+            "period": "日期未抓取",
+            "reason": "",
+            "level": "5分盤",
+            "end_date": "日期未抓取",
+            "countdown": 0,
+            "price": 45.0,
+            "change": 9.89
+        },
+        {
+            "market": "上櫃",
             "code": "3259",
             "name": "鑫創",
             "publish_date": "",
@@ -102,8 +115,8 @@
             "level": "5分盤",
             "end_date": "日期未抓取",
             "countdown": 0,
-            "price": 5.19,
-            "change": 5.92
+            "price": 5.39,
+            "change": 10.0
         },
         {
             "market": "上櫃",
@@ -115,8 +128,8 @@
             "level": "5分盤",
             "end_date": "日期未抓取",
             "countdown": 0,
-            "price": 1595.0,
-            "change": 4.25
+            "price": 1605.0,
+            "change": 4.9
         },
         {
             "market": "上櫃",
@@ -141,8 +154,8 @@
             "level": "5分盤",
             "end_date": "日期未抓取",
             "countdown": 0,
-            "price": 54.7,
-            "change": 9.62
+            "price": 54.0,
+            "change": 8.22
         },
         {
             "market": "上櫃",
@@ -167,8 +180,8 @@
             "level": "5分盤",
             "end_date": "日期未抓取",
             "countdown": 0,
-            "price": 498.5,
-            "change": 7.55
+            "price": 500.0,
+            "change": 7.87
         },
         {
             "market": "上櫃",
@@ -193,8 +206,8 @@
             "level": "5分盤",
             "end_date": "日期未抓取",
             "countdown": 0,
-            "price": 81.4,
-            "change": 9.56
+            "price": 81.7,
+            "change": 9.96
         },
         {
             "market": "上櫃",
@@ -232,8 +245,8 @@
             "level": "5分盤",
             "end_date": "日期未抓取",
             "countdown": 0,
-            "price": 29.95,
-            "change": 7.73
+            "price": 29.1,
+            "change": 4.68
         },
         {
             "market": "上櫃",
@@ -258,47 +271,8 @@
             "level": "5分盤",
             "end_date": "日期未抓取",
             "countdown": 0,
-            "price": 84.2,
-            "change": 8.65
-        },
-        {
-            "market": "上櫃",
-            "code": "6538",
-            "name": "倉和",
-            "publish_date": "",
-            "period": "日期未抓取",
-            "reason": "",
-            "level": "5分盤",
-            "end_date": "日期未抓取",
-            "countdown": 0,
-            "price": 209.5,
-            "change": 5.81
-        },
-        {
-            "market": "上櫃",
-            "code": "7584",
-            "name": "樂意",
-            "publish_date": "",
-            "period": "日期未抓取",
-            "reason": "",
-            "level": "5分盤",
-            "end_date": "日期未抓取",
-            "countdown": 0,
-            "price": 40.0,
-            "change": 0.88
-        },
-        {
-            "market": "上櫃",
-            "code": "3491",
-            "name": "昇達科",
-            "publish_date": "",
-            "period": "日期未抓取",
-            "reason": "",
-            "level": "5分盤",
-            "end_date": "日期未抓取",
-            "countdown": 0,
-            "price": 1625.0,
-            "change": 9.8
+            "price": 85.0,
+            "change": 9.68
         },
         {
             "market": "上市",
@@ -323,8 +297,8 @@
             "level": "5分盤",
             "end_date": "115/12/01",
             "countdown": 1,
-            "price": 65.5,
-            "change": 8.44
+            "price": 65.8,
+            "change": 8.94
         },
         {
             "market": "上市",
@@ -336,8 +310,8 @@
             "level": "20分盤",
             "end_date": "115/12/02",
             "countdown": 2,
-            "price": 192.0,
-            "change": 5.21
+            "price": 200.5,
+            "change": 9.86
         },
         {
             "market": "上市",
@@ -349,8 +323,8 @@
             "level": "45分盤",
             "end_date": "115/12/02",
             "countdown": 2,
-            "price": 4.24,
-            "change": 2.42
+            "price": 4.55,
+            "change": 9.9
         },
         {
             "market": "上市",
@@ -369,16 +343,44 @@
     "exited_stocks": [
         {
             "market": "上櫃",
-            "code": "5013",
-            "name": "強新",
+            "code": "6538",
+            "name": "倉和",
             "publish_date": "",
             "period": "日期未抓取",
             "reason": "",
             "level": "5分盤",
             "end_date": "日期未抓取",
             "countdown": 0,
-            "price": 43.6,
-            "change": 6.47,
+            "price": 207.5,
+            "change": 4.8,
+            "exit_date": "2026-11-30"
+        },
+        {
+            "market": "上櫃",
+            "code": "7584",
+            "name": "樂意",
+            "publish_date": "",
+            "period": "日期未抓取",
+            "reason": "",
+            "level": "5分盤",
+            "end_date": "日期未抓取",
+            "countdown": 0,
+            "price": 40.2,
+            "change": 1.39,
+            "exit_date": "2026-11-30"
+        },
+        {
+            "market": "上櫃",
+            "code": "3491",
+            "name": "昇達科",
+            "publish_date": "",
+            "period": "日期未抓取",
+            "reason": "",
+            "level": "5分盤",
+            "end_date": "日期未抓取",
+            "countdown": 0,
+            "price": 1625.0,
+            "change": 9.8,
             "exit_date": "2026-11-30"
         },
         {
