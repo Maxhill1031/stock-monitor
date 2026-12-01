@@ -1,31 +1,31 @@
 {
-    "update_time": "2026-12-01 19:32:36",
+    "update_time": "2026-12-02 01:14:59",
     "disposal_stocks": [
         {
             "market": "上市",
-            "code": "3443",
-            "name": "創意",
-            "publish_date": "115/11/24",
-            "period": "115/11/25～115/12/01",
-            "reason": "第一次處置",
-            "level": "5分盤",
-            "end_date": "115/12/01",
+            "code": "3532",
+            "name": "台勝科",
+            "publish_date": "115/11/25",
+            "period": "115/11/26～115/12/02",
+            "reason": "第二次處置",
+            "level": "20分盤",
+            "end_date": "115/12/02",
             "countdown": 0,
-            "price": 6150.0,
-            "change": 9.92
+            "price": 215.0,
+            "change": 7.23
         },
         {
             "market": "上市",
-            "code": "6456",
-            "name": "GIS-KY",
-            "publish_date": "115/11/24",
-            "period": "115/11/25～115/12/01",
-            "reason": "第一次處置",
-            "level": "5分盤",
-            "end_date": "115/12/01",
+            "code": "3593",
+            "name": "力銘",
+            "publish_date": "115/11/25",
+            "period": "115/11/26～115/12/02",
+            "reason": "人工管制撮合",
+            "level": "45分盤",
+            "end_date": "115/12/02",
             "countdown": 0,
-            "price": 69.2,
-            "change": 5.17
+            "price": 4.95,
+            "change": 8.79
         },
         {
             "market": "上櫃",
@@ -133,32 +133,6 @@
         },
         {
             "market": "上市",
-            "code": "3532",
-            "name": "台勝科",
-            "publish_date": "115/11/25",
-            "period": "115/11/26～115/12/02",
-            "reason": "第二次處置",
-            "level": "20分盤",
-            "end_date": "115/12/02",
-            "countdown": 1,
-            "price": 215.0,
-            "change": 7.23
-        },
-        {
-            "market": "上市",
-            "code": "3593",
-            "name": "力銘",
-            "publish_date": "115/11/25",
-            "period": "115/11/26～115/12/02",
-            "reason": "人工管制撮合",
-            "level": "45分盤",
-            "end_date": "115/12/02",
-            "countdown": 1,
-            "price": 4.95,
-            "change": 8.79
-        },
-        {
-            "market": "上市",
             "code": "7827",
             "name": "漢康-KY創",
             "publish_date": "115/11/26",
@@ -166,7 +140,7 @@
             "reason": "第一次處置",
             "level": "5分盤",
             "end_date": "115/12/03",
-            "countdown": 2,
+            "countdown": 1,
             "price": 66.6,
             "change": 9.9
         },
@@ -174,17 +148,45 @@
             "market": "上市",
             "code": "6225",
             "name": "天瀚",
-            "publish_date": "*115/12/01",
+            "publish_date": "115/12/01",
             "period": "115/12/02～115/12/08",
             "reason": "人工管制撮合",
             "level": "5分盤",
             "end_date": "115/12/08",
-            "countdown": 7,
+            "countdown": 6,
             "price": 85.7,
             "change": 6.59
         }
     ],
     "exited_stocks": [
+        {
+            "market": "上市",
+            "code": "3443",
+            "name": "創意",
+            "publish_date": "115/11/24",
+            "period": "115/11/25～115/12/01",
+            "reason": "第一次處置",
+            "level": "5分盤",
+            "end_date": "115/12/01",
+            "countdown": 0,
+            "price": 6150.0,
+            "change": 9.92,
+            "exit_date": "2026-12-02"
+        },
+        {
+            "market": "上市",
+            "code": "6456",
+            "name": "GIS-KY",
+            "publish_date": "115/11/24",
+            "period": "115/11/25～115/12/01",
+            "reason": "第一次處置",
+            "level": "5分盤",
+            "end_date": "115/12/01",
+            "countdown": 0,
+            "price": 69.2,
+            "change": 5.17,
+            "exit_date": "2026-12-02"
+        },
         {
             "market": "上櫃",
             "code": "1569",
@@ -450,20 +452,6 @@
             "price": 860.0,
             "change": 9.97,
             "exit_date": "2026-11-27"
-        },
-        {
-            "market": "上櫃",
-            "code": "3441",
-            "name": "聯一光",
-            "publish_date": "",
-            "period": "日期未抓取",
-            "reason": "",
-            "level": "5分盤",
-            "end_date": "日期未抓取",
-            "countdown": 0,
-            "price": 137.5,
-            "change": 10.0,
-            "exit_date": "2026-11-26"
         }
     ],
     "etf_stocks": [
