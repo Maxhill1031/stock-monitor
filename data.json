@@ -1,31 +1,31 @@
 {
-    "update_time": "2026-12-02 16:12:35",
+    "update_time": "2026-12-03 02:01:10",
     "disposal_stocks": [
         {
             "market": "上市",
-            "code": "3532",
-            "name": "台勝科",
-            "publish_date": "115/11/25",
-            "period": "115/11/26～115/12/02",
-            "reason": "第二次處置",
-            "level": "20分盤",
-            "end_date": "115/12/02",
+            "code": "7827",
+            "name": "漢康-KY創",
+            "publish_date": "115/11/26",
+            "period": "115/11/27～115/12/03",
+            "reason": "第一次處置",
+            "level": "5分盤",
+            "end_date": "115/12/03",
             "countdown": 0,
-            "price": 224.0,
-            "change": 4.19
+            "price": 73.2,
+            "change": 9.91
         },
         {
-            "market": "上市",
-            "code": "3593",
-            "name": "力銘",
-            "publish_date": "115/11/25",
-            "period": "115/11/26～115/12/02",
-            "reason": "人工管制撮合",
-            "level": "45分盤",
-            "end_date": "115/12/02",
+            "market": "上櫃",
+            "code": "3691",
+            "name": "碩禾",
+            "publish_date": "",
+            "period": "日期未抓取",
+            "reason": "",
+            "level": "5分盤",
+            "end_date": "日期未抓取",
             "countdown": 0,
-            "price": 4.88,
-            "change": -1.41
+            "price": 127.0,
+            "change": -4.87
         },
         {
             "market": "上櫃",
@@ -94,19 +94,6 @@
         },
         {
             "market": "上市",
-            "code": "7827",
-            "name": "漢康-KY創",
-            "publish_date": "115/11/26",
-            "period": "115/11/27～115/12/03",
-            "reason": "第一次處置",
-            "level": "5分盤",
-            "end_date": "115/12/03",
-            "countdown": 1,
-            "price": 73.2,
-            "change": 9.91
-        },
-        {
-            "market": "上市",
             "code": "6225",
             "name": "天瀚",
             "publish_date": "115/12/01",
@@ -114,12 +101,66 @@
             "reason": "人工管制撮合",
             "level": "5分盤",
             "end_date": "115/12/08",
-            "countdown": 6,
+            "countdown": 5,
             "price": 89.7,
             "change": 4.67
+        },
+        {
+            "market": "上市",
+            "code": "3653",
+            "name": "健策",
+            "publish_date": "115/12/02",
+            "period": "115/12/03～115/12/09",
+            "reason": "第二次處置",
+            "level": "20分盤",
+            "end_date": "115/12/09",
+            "countdown": 6,
+            "price": 5155.0,
+            "change": -2.83
+        },
+        {
+            "market": "上市",
+            "code": "9103",
+            "name": "美德醫療-DR",
+            "publish_date": "115/12/02",
+            "period": "115/12/03～115/12/09",
+            "reason": "第一次處置",
+            "level": "5分盤",
+            "end_date": "115/12/09",
+            "countdown": 6,
+            "price": 4.65,
+            "change": 0.43
         }
     ],
     "exited_stocks": [
+        {
+            "market": "上市",
+            "code": "3532",
+            "name": "台勝科",
+            "publish_date": "115/11/25",
+            "period": "115/11/26～115/12/02",
+            "reason": "第二次處置",
+            "level": "20分盤",
+            "end_date": "115/12/02",
+            "countdown": 0,
+            "price": 224.0,
+            "change": 4.19,
+            "exit_date": "2026-12-03"
+        },
+        {
+            "market": "上市",
+            "code": "3593",
+            "name": "力銘",
+            "publish_date": "115/11/25",
+            "period": "115/11/26～115/12/02",
+            "reason": "人工管制撮合",
+            "level": "45分盤",
+            "end_date": "115/12/02",
+            "countdown": 0,
+            "price": 4.88,
+            "change": -1.41,
+            "exit_date": "2026-12-03"
+        },
         {
             "market": "上櫃",
             "code": "3287",
@@ -276,20 +317,6 @@
         },
         {
             "market": "上市",
-            "code": "3653",
-            "name": "健策",
-            "publish_date": "115/11/23",
-            "period": "115/11/24～115/11/30",
-            "reason": "第一次處置",
-            "level": "5分盤",
-            "end_date": "115/11/30",
-            "countdown": 0,
-            "price": 5210.0,
-            "change": 6.65,
-            "exit_date": "2026-12-01"
-        },
-        {
-            "market": "上市",
             "code": "4526",
             "name": "東台",
             "publish_date": "115/11/23",
@@ -427,34 +454,6 @@
             "price": 30.05,
             "change": -3.69,
             "exit_date": "2026-11-28"
-        },
-        {
-            "market": "上櫃",
-            "code": "4534",
-            "name": "慶騰",
-            "publish_date": "",
-            "period": "日期未抓取",
-            "reason": "",
-            "level": "5分盤",
-            "end_date": "日期未抓取",
-            "countdown": 0,
-            "price": 20.35,
-            "change": -5.79,
-            "exit_date": "2026-11-27"
-        },
-        {
-            "market": "上市",
-            "code": "7610",
-            "name": "聯友金屬-創",
-            "publish_date": "115/11/19",
-            "period": "115/11/20～115/11/26",
-            "reason": "第一次處置",
-            "level": "5分盤",
-            "end_date": "115/11/26",
-            "countdown": 0,
-            "price": 860.0,
-            "change": 9.97,
-            "exit_date": "2026-11-27"
         }
     ],
     "etf_stocks": [
