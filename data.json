@@ -1,5 +1,5 @@
 {
-    "update_time": "2026-12-03 12:38:46",
+    "update_time": "2026-12-03 20:50:30",
     "disposal_stocks": [
         {
             "market": "上市",
@@ -11,8 +11,21 @@
             "level": "5分盤",
             "end_date": "115/12/03",
             "countdown": 0,
-            "price": 79.4,
-            "change": 8.47
+            "price": 79.9,
+            "change": 9.15
+        },
+        {
+            "market": "上櫃",
+            "code": "7717",
+            "name": "萊德光電-KY",
+            "publish_date": "",
+            "period": "日期未抓取",
+            "reason": "",
+            "level": "5分盤",
+            "end_date": "日期未抓取",
+            "countdown": 0,
+            "price": 700.0,
+            "change": 1.74
         },
         {
             "market": "上櫃",
@@ -24,8 +37,8 @@
             "level": "5分盤",
             "end_date": "日期未抓取",
             "countdown": 0,
-            "price": 133.5,
-            "change": 5.12
+            "price": 135.5,
+            "change": 6.69
         },
         {
             "market": "上櫃",
@@ -37,8 +50,8 @@
             "level": "5分盤",
             "end_date": "日期未抓取",
             "countdown": 0,
-            "price": 49.85,
-            "change": 1.32
+            "price": 50.6,
+            "change": 2.85
         },
         {
             "market": "上櫃",
@@ -50,8 +63,8 @@
             "level": "5分盤",
             "end_date": "日期未抓取",
             "countdown": 0,
-            "price": 7.12,
-            "change": 9.54
+            "price": 6.55,
+            "change": 0.77
         },
         {
             "market": "上櫃",
@@ -63,9 +76,89 @@
             "level": "5分盤",
             "end_date": "日期未抓取",
             "countdown": 0,
-            "price": 2000.0,
-            "change": 6.38
+            "price": 1980.0,
+            "change": 5.32
         },
+        {
+            "market": "上市",
+            "code": "6225",
+            "name": "天瀚",
+            "publish_date": "115/12/01",
+            "period": "115/12/02～115/12/08",
+            "reason": "人工管制撮合",
+            "level": "5分盤",
+            "end_date": "115/12/08",
+            "countdown": 5,
+            "price": 98.6,
+            "change": 9.92
+        },
+        {
+            "market": "上市",
+            "code": "3653",
+            "name": "健策",
+            "publish_date": "115/12/02",
+            "period": "115/12/03～115/12/09",
+            "reason": "第二次處置",
+            "level": "20分盤",
+            "end_date": "115/12/09",
+            "countdown": 6,
+            "price": 5415.0,
+            "change": 5.04
+        },
+        {
+            "market": "上市",
+            "code": "9103",
+            "name": "美德醫療-DR",
+            "publish_date": "115/12/02",
+            "period": "115/12/03～115/12/09",
+            "reason": "第一次處置",
+            "level": "5分盤",
+            "end_date": "115/12/09",
+            "countdown": 6,
+            "price": 4.67,
+            "change": 0.43
+        },
+        {
+            "market": "上市",
+            "code": "2313",
+            "name": "華通",
+            "publish_date": "*115/12/03",
+            "period": "115/12/04～115/12/10",
+            "reason": "第一次處置",
+            "level": "5分盤",
+            "end_date": "115/12/10",
+            "countdown": 7,
+            "price": 235.5,
+            "change": 4.2
+        },
+        {
+            "market": "上市",
+            "code": "6908",
+            "name": "宏碁遊戲-創",
+            "publish_date": "*115/12/03",
+            "period": "115/12/04～115/12/10",
+            "reason": "第一次處置",
+            "level": "5分盤",
+            "end_date": "115/12/10",
+            "countdown": 7,
+            "price": 30.15,
+            "change": -9.87
+        },
+        {
+            "market": "上市",
+            "code": "2485",
+            "name": "兆赫",
+            "publish_date": "*115/12/03",
+            "period": "115/12/04～115/12/14",
+            "reason": "第一次處置",
+            "level": "5分盤",
+            "end_date": "115/12/14",
+            "countdown": 11,
+            "price": 37.15,
+            "change": 2.48
+        }
+    ],
+    "exited_stocks": [
         {
             "market": "上櫃",
             "code": "4577",
@@ -77,7 +170,8 @@
             "end_date": "日期未抓取",
             "countdown": 0,
             "price": 94.1,
-            "change": 9.93
+            "change": 9.93,
+            "exit_date": "2026-12-03"
         },
         {
             "market": "上櫃",
@@ -90,49 +184,9 @@
             "end_date": "日期未抓取",
             "countdown": 0,
             "price": 66.1,
-            "change": 9.98
+            "change": 9.98,
+            "exit_date": "2026-12-03"
         },
-        {
-            "market": "上市",
-            "code": "6225",
-            "name": "天瀚",
-            "publish_date": "115/12/01",
-            "period": "115/12/02～115/12/08",
-            "reason": "人工管制撮合",
-            "level": "5分盤",
-            "end_date": "115/12/08",
-            "countdown": 5,
-            "price": 95.0,
-            "change": 5.91
-        },
-        {
-            "market": "上市",
-            "code": "3653",
-            "name": "健策",
-            "publish_date": "115/12/02",
-            "period": "115/12/03～115/12/09",
-            "reason": "第二次處置",
-            "level": "20分盤",
-            "end_date": "115/12/09",
-            "countdown": 6,
-            "price": 5365.0,
-            "change": 4.07
-        },
-        {
-            "market": "上市",
-            "code": "9103",
-            "name": "美德醫療-DR",
-            "publish_date": "115/12/02",
-            "period": "115/12/03～115/12/09",
-            "reason": "第一次處置",
-            "level": "5分盤",
-            "end_date": "115/12/09",
-            "countdown": 6,
-            "price": 4.68,
-            "change": 0.65
-        }
-    ],
-    "exited_stocks": [
         {
             "market": "上市",
             "code": "3532",
