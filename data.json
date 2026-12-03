@@ -1,19 +1,6 @@
 {
-    "update_time": "2026-12-03 20:50:30",
+    "update_time": "2026-12-04 05:59:26",
     "disposal_stocks": [
-        {
-            "market": "上市",
-            "code": "7827",
-            "name": "漢康-KY創",
-            "publish_date": "115/11/26",
-            "period": "115/11/27～115/12/03",
-            "reason": "第一次處置",
-            "level": "5分盤",
-            "end_date": "115/12/03",
-            "countdown": 0,
-            "price": 79.9,
-            "change": 9.15
-        },
         {
             "market": "上櫃",
             "code": "7717",
@@ -88,7 +75,7 @@
             "reason": "人工管制撮合",
             "level": "5分盤",
             "end_date": "115/12/08",
-            "countdown": 5,
+            "countdown": 4,
             "price": 98.6,
             "change": 9.92
         },
@@ -101,7 +88,7 @@
             "reason": "第二次處置",
             "level": "20分盤",
             "end_date": "115/12/09",
-            "countdown": 6,
+            "countdown": 5,
             "price": 5415.0,
             "change": 5.04
         },
@@ -114,7 +101,7 @@
             "reason": "第一次處置",
             "level": "5分盤",
             "end_date": "115/12/09",
-            "countdown": 6,
+            "countdown": 5,
             "price": 4.67,
             "change": 0.43
         },
@@ -122,12 +109,12 @@
             "market": "上市",
             "code": "2313",
             "name": "華通",
-            "publish_date": "*115/12/03",
+            "publish_date": "115/12/03",
             "period": "115/12/04～115/12/10",
             "reason": "第一次處置",
             "level": "5分盤",
             "end_date": "115/12/10",
-            "countdown": 7,
+            "countdown": 6,
             "price": 235.5,
             "change": 4.2
         },
@@ -135,12 +122,12 @@
             "market": "上市",
             "code": "6908",
             "name": "宏碁遊戲-創",
-            "publish_date": "*115/12/03",
+            "publish_date": "115/12/03",
             "period": "115/12/04～115/12/10",
             "reason": "第一次處置",
             "level": "5分盤",
             "end_date": "115/12/10",
-            "countdown": 7,
+            "countdown": 6,
             "price": 30.15,
             "change": -9.87
         },
@@ -148,17 +135,31 @@
             "market": "上市",
             "code": "2485",
             "name": "兆赫",
-            "publish_date": "*115/12/03",
+            "publish_date": "115/12/03",
             "period": "115/12/04～115/12/14",
             "reason": "第一次處置",
             "level": "5分盤",
             "end_date": "115/12/14",
-            "countdown": 11,
+            "countdown": 10,
             "price": 37.15,
             "change": 2.48
         }
     ],
     "exited_stocks": [
+        {
+            "market": "上市",
+            "code": "7827",
+            "name": "漢康-KY創",
+            "publish_date": "115/11/26",
+            "period": "115/11/27～115/12/03",
+            "reason": "第一次處置",
+            "level": "5分盤",
+            "end_date": "115/12/03",
+            "countdown": 0,
+            "price": 79.9,
+            "change": 9.15,
+            "exit_date": "2026-12-04"
+        },
         {
             "market": "上櫃",
             "code": "4577",
@@ -494,20 +495,6 @@
             "price": 1625.0,
             "change": 9.8,
             "exit_date": "2026-11-30"
-        },
-        {
-            "market": "上市",
-            "code": "2305",
-            "name": "全友",
-            "publish_date": "115/11/20",
-            "period": "115/11/23～115/11/27",
-            "reason": "第一次處置",
-            "level": "5分盤",
-            "end_date": "115/11/27",
-            "countdown": 0,
-            "price": 30.05,
-            "change": -3.69,
-            "exit_date": "2026-11-28"
         }
     ],
     "etf_stocks": [
