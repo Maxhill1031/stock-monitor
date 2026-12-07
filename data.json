@@ -1,5 +1,5 @@
 {
-    "update_time": "2026-12-07 17:42:31",
+    "update_time": "2026-12-07 19:06:48",
     "disposal_stocks": [
         {
             "market": "上櫃",
@@ -143,6 +143,45 @@
             "countdown": 7,
             "price": 37.3,
             "change": 2.61
+        },
+        {
+            "market": "上市",
+            "code": "6272",
+            "name": "驊陞",
+            "publish_date": "*115/12/07",
+            "period": "115/12/08～115/12/14",
+            "reason": "第一次處置",
+            "level": "5分盤",
+            "end_date": "115/12/14",
+            "countdown": 7,
+            "price": 23.0,
+            "change": -8.91
+        },
+        {
+            "market": "上市",
+            "code": "8466",
+            "name": "美吉吉-KY",
+            "publish_date": "*115/12/07",
+            "period": "115/12/08～115/12/14",
+            "reason": "第一次處置",
+            "level": "5分盤",
+            "end_date": "115/12/14",
+            "countdown": 7,
+            "price": 19.35,
+            "change": 0.0
+        },
+        {
+            "market": "上市",
+            "code": "6213",
+            "name": "聯茂",
+            "publish_date": "*115/12/07",
+            "period": "115/12/08～115/12/16",
+            "reason": "第二次處置",
+            "level": "20分盤",
+            "end_date": "115/12/16",
+            "countdown": 9,
+            "price": 528.0,
+            "change": -9.9
         }
     ],
     "exited_stocks": [
