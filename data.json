@@ -1,6 +1,58 @@
 {
-    "update_time": "2026-12-08 16:01:52",
+    "update_time": "2026-12-08 19:47:37",
     "disposal_stocks": [
+        {
+            "market": "上市",
+            "code": "6225",
+            "name": "天瀚",
+            "publish_date": "115/12/01",
+            "period": "115/12/02～115/12/08",
+            "reason": "人工管制撮合",
+            "level": "5分盤",
+            "end_date": "115/12/08",
+            "countdown": 0,
+            "price": 110.0,
+            "change": 4.76
+        },
+        {
+            "market": "上櫃",
+            "code": "3529",
+            "name": "力旺",
+            "publish_date": "",
+            "period": "日期未抓取",
+            "reason": "",
+            "level": "5分盤",
+            "end_date": "日期未抓取",
+            "countdown": 0,
+            "price": 2950.0,
+            "change": 3.51
+        },
+        {
+            "market": "上櫃",
+            "code": "4577",
+            "name": "達航科技",
+            "publish_date": "",
+            "period": "日期未抓取",
+            "reason": "",
+            "level": "5分盤",
+            "end_date": "日期未抓取",
+            "countdown": 0,
+            "price": 94.0,
+            "change": 1.73
+        },
+        {
+            "market": "上櫃",
+            "code": "6690",
+            "name": "安碁資訊",
+            "publish_date": "",
+            "period": "日期未抓取",
+            "reason": "",
+            "level": "5分盤",
+            "end_date": "日期未抓取",
+            "countdown": 0,
+            "price": 295.0,
+            "change": -2.48
+        },
         {
             "market": "上櫃",
             "code": "3441",
@@ -52,22 +104,6 @@
             "countdown": 0,
             "price": 130.0,
             "change": 2.36
-        }
-    ],
-    "exited_stocks": [
-        {
-            "market": "上市",
-            "code": "6225",
-            "name": "天瀚",
-            "publish_date": "115/12/01",
-            "period": "115/12/02～115/12/08",
-            "reason": "人工管制撮合",
-            "level": "5分盤",
-            "end_date": "115/12/08",
-            "countdown": 0,
-            "price": 110.0,
-            "change": 4.76,
-            "exit_date": "2026-12-08"
         },
         {
             "market": "上市",
@@ -80,8 +116,7 @@
             "end_date": "115/12/09",
             "countdown": 1,
             "price": 4880.0,
-            "change": 6.32,
-            "exit_date": "2026-12-08"
+            "change": 6.32
         },
         {
             "market": "上市",
@@ -94,8 +129,7 @@
             "end_date": "115/12/09",
             "countdown": 1,
             "price": 4.64,
-            "change": -0.22,
-            "exit_date": "2026-12-08"
+            "change": -0.22
         },
         {
             "market": "上市",
@@ -108,8 +142,7 @@
             "end_date": "115/12/10",
             "countdown": 2,
             "price": 224.0,
-            "change": 3.23,
-            "exit_date": "2026-12-08"
+            "change": 3.23
         },
         {
             "market": "上市",
@@ -122,8 +155,7 @@
             "end_date": "115/12/10",
             "countdown": 2,
             "price": 27.0,
-            "change": 0.0,
-            "exit_date": "2026-12-08"
+            "change": 0.0
         },
         {
             "market": "上市",
@@ -136,8 +168,7 @@
             "end_date": "115/12/11",
             "countdown": 3,
             "price": 1205.0,
-            "change": 1.26,
-            "exit_date": "2026-12-08"
+            "change": 1.26
         },
         {
             "market": "上市",
@@ -150,8 +181,7 @@
             "end_date": "115/12/14",
             "countdown": 6,
             "price": 37.0,
-            "change": -0.8,
-            "exit_date": "2026-12-08"
+            "change": -0.8
         },
         {
             "market": "上市",
@@ -164,8 +194,7 @@
             "end_date": "115/12/14",
             "countdown": 6,
             "price": 25.3,
-            "change": 10.0,
-            "exit_date": "2026-12-08"
+            "change": 10.0
         },
         {
             "market": "上市",
@@ -178,8 +207,7 @@
             "end_date": "115/12/14",
             "countdown": 6,
             "price": 19.3,
-            "change": -0.26,
-            "exit_date": "2026-12-08"
+            "change": -0.26
         },
         {
             "market": "上市",
@@ -192,9 +220,10 @@
             "end_date": "115/12/16",
             "countdown": 8,
             "price": 514.0,
-            "change": -2.65,
-            "exit_date": "2026-12-08"
-        },
+            "change": -2.65
+        }
+    ],
+    "exited_stocks": [
         {
             "market": "上櫃",
             "code": "5013",
@@ -250,20 +279,6 @@
             "price": 79.9,
             "change": 9.15,
             "exit_date": "2026-12-04"
-        },
-        {
-            "market": "上櫃",
-            "code": "4577",
-            "name": "達航科技",
-            "publish_date": "",
-            "period": "日期未抓取",
-            "reason": "",
-            "level": "5分盤",
-            "end_date": "日期未抓取",
-            "countdown": 0,
-            "price": 94.1,
-            "change": 9.93,
-            "exit_date": "2026-12-03"
         },
         {
             "market": "上櫃",
