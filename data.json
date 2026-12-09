@@ -1,5 +1,5 @@
 {
-    "update_time": "2026-12-09 15:29:48",
+    "update_time": "2026-12-09 20:35:39",
     "disposal_stocks": [
         {
             "market": "上市",
@@ -26,6 +26,58 @@
             "countdown": 0,
             "price": 4.58,
             "change": -1.29
+        },
+        {
+            "market": "上櫃",
+            "code": "5490",
+            "name": "同亨",
+            "publish_date": "",
+            "period": "日期未抓取",
+            "reason": "",
+            "level": "5分盤",
+            "end_date": "日期未抓取",
+            "countdown": 0,
+            "price": 39.3,
+            "change": 7.97
+        },
+        {
+            "market": "上櫃",
+            "code": "6245",
+            "name": "立端",
+            "publish_date": "",
+            "period": "日期未抓取",
+            "reason": "",
+            "level": "5分盤",
+            "end_date": "日期未抓取",
+            "countdown": 0,
+            "price": 115.0,
+            "change": 1.77
+        },
+        {
+            "market": "上櫃",
+            "code": "6590",
+            "name": "普鴻",
+            "publish_date": "",
+            "period": "日期未抓取",
+            "reason": "",
+            "level": "5分盤",
+            "end_date": "日期未抓取",
+            "countdown": 0,
+            "price": 140.5,
+            "change": 9.77
+        },
+        {
+            "market": "上櫃",
+            "code": "6865",
+            "name": "偉康科技",
+            "publish_date": "",
+            "period": "日期未抓取",
+            "reason": "",
+            "level": "5分盤",
+            "end_date": "日期未抓取",
+            "countdown": 0,
+            "price": 44.5,
+            "change": 7.88
         },
         {
             "market": "上櫃",
