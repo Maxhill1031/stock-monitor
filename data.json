@@ -1,5 +1,5 @@
 {
-    "update_time": "2026-12-12 00:16:20",
+    "update_time": "2026-12-12 01:45:21",
     "disposal_stocks": [
         {
             "market": "上櫃",
@@ -187,7 +187,7 @@
             "market": "上市",
             "code": "3051",
             "name": "力特",
-            "publish_date": "*115/12/11",
+            "publish_date": "115/12/11",
             "period": "115/12/14～115/12/18",
             "reason": "第一次處置",
             "level": "5分盤",
