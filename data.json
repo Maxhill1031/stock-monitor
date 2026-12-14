@@ -1,57 +1,31 @@
 {
-    "update_time": "2026-12-12 11:40:42",
+    "update_time": "2026-12-14 18:30:37",
     "disposal_stocks": [
         {
             "market": "上櫃",
-            "code": "3529",
-            "name": "力旺",
+            "code": "1799",
+            "name": "易威",
             "publish_date": "",
             "period": "日期未抓取",
             "reason": "",
             "level": "5分盤",
             "end_date": "日期未抓取",
             "countdown": 0,
-            "price": 3095.0,
-            "change": -3.88
+            "price": 31.7,
+            "change": 0.0
         },
         {
             "market": "上櫃",
-            "code": "8155",
-            "name": "博智",
+            "code": "4174",
+            "name": "浩鼎",
             "publish_date": "",
             "period": "日期未抓取",
             "reason": "",
             "level": "5分盤",
             "end_date": "日期未抓取",
             "countdown": 0,
-            "price": 156.5,
-            "change": -9.8
-        },
-        {
-            "market": "上櫃",
-            "code": "5490",
-            "name": "同亨",
-            "publish_date": "",
-            "period": "日期未抓取",
-            "reason": "",
-            "level": "5分盤",
-            "end_date": "日期未抓取",
-            "countdown": 0,
-            "price": 42.1,
-            "change": 1.32
-        },
-        {
-            "market": "上櫃",
-            "code": "6245",
-            "name": "立端",
-            "publish_date": "",
-            "period": "日期未抓取",
-            "reason": "",
-            "level": "5分盤",
-            "end_date": "日期未抓取",
-            "countdown": 0,
-            "price": 111.5,
-            "change": -5.91
+            "price": 116.5,
+            "change": 9.91
         },
         {
             "market": "上櫃",
@@ -63,8 +37,8 @@
             "level": "5分盤",
             "end_date": "日期未抓取",
             "countdown": 0,
-            "price": 169.5,
-            "change": 9.71
+            "price": 186.0,
+            "change": 9.73
         },
         {
             "market": "上櫃",
@@ -76,8 +50,60 @@
             "level": "5分盤",
             "end_date": "日期未抓取",
             "countdown": 0,
-            "price": 46.5,
-            "change": 2.42
+            "price": 50.3,
+            "change": 8.17
+        },
+        {
+            "market": "上櫃",
+            "code": "3529",
+            "name": "力旺",
+            "publish_date": "",
+            "period": "日期未抓取",
+            "reason": "",
+            "level": "5分盤",
+            "end_date": "日期未抓取",
+            "countdown": 0,
+            "price": 3400.0,
+            "change": 9.85
+        },
+        {
+            "market": "上櫃",
+            "code": "8155",
+            "name": "博智",
+            "publish_date": "",
+            "period": "日期未抓取",
+            "reason": "",
+            "level": "5分盤",
+            "end_date": "日期未抓取",
+            "countdown": 0,
+            "price": 162.5,
+            "change": 3.83
+        },
+        {
+            "market": "上櫃",
+            "code": "5490",
+            "name": "同亨",
+            "publish_date": "",
+            "period": "日期未抓取",
+            "reason": "",
+            "level": "5分盤",
+            "end_date": "日期未抓取",
+            "countdown": 0,
+            "price": 43.0,
+            "change": 2.14
+        },
+        {
+            "market": "上櫃",
+            "code": "6245",
+            "name": "立端",
+            "publish_date": "",
+            "period": "日期未抓取",
+            "reason": "",
+            "level": "5分盤",
+            "end_date": "日期未抓取",
+            "countdown": 0,
+            "price": 122.5,
+            "change": 9.87
         },
         {
             "market": "上櫃",
@@ -89,8 +115,8 @@
             "level": "5分盤",
             "end_date": "日期未抓取",
             "countdown": 0,
-            "price": 93.6,
-            "change": -10.0
+            "price": 95.0,
+            "change": 1.5
         },
         {
             "market": "上櫃",
@@ -102,8 +128,8 @@
             "level": "5分盤",
             "end_date": "日期未抓取",
             "countdown": 0,
-            "price": 298.0,
-            "change": -8.31
+            "price": 327.5,
+            "change": 9.9
         },
         {
             "market": "上櫃",
@@ -115,9 +141,11 @@
             "level": "5分盤",
             "end_date": "日期未抓取",
             "countdown": 0,
-            "price": 133.0,
-            "change": -9.83
-        },
+            "price": 144.5,
+            "change": 8.65
+        }
+    ],
+    "exited_stocks": [
         {
             "market": "上櫃",
             "code": "6870",
@@ -128,8 +156,9 @@
             "level": "5分盤",
             "end_date": "日期未抓取",
             "countdown": 0,
-            "price": 569.0,
-            "change": -9.97
+            "price": 590.0,
+            "change": 3.69,
+            "exit_date": "2026-12-14"
         },
         {
             "market": "上市",
@@ -141,8 +170,9 @@
             "level": "5分盤",
             "end_date": "115/12/14",
             "countdown": 2,
-            "price": 32.9,
-            "change": -6.8
+            "price": 32.4,
+            "change": -1.52,
+            "exit_date": "2026-12-14"
         },
         {
             "market": "上市",
@@ -154,8 +184,9 @@
             "level": "5分盤",
             "end_date": "115/12/14",
             "countdown": 2,
-            "price": 23.7,
-            "change": -4.05
+            "price": 23.0,
+            "change": -2.95,
+            "exit_date": "2026-12-14"
         },
         {
             "market": "上市",
@@ -167,8 +198,9 @@
             "level": "5分盤",
             "end_date": "115/12/14",
             "countdown": 2,
-            "price": 19.25,
-            "change": 0.52
+            "price": 18.9,
+            "change": -1.82,
+            "exit_date": "2026-12-14"
         },
         {
             "market": "上市",
@@ -180,8 +212,9 @@
             "level": "20分盤",
             "end_date": "115/12/16",
             "countdown": 4,
-            "price": 463.0,
-            "change": -9.92
+            "price": 430.0,
+            "change": -7.13,
+            "exit_date": "2026-12-14"
         },
         {
             "market": "上市",
@@ -193,11 +226,10 @@
             "level": "5分盤",
             "end_date": "115/12/18",
             "countdown": 6,
-            "price": 23.9,
-            "change": -2.85
-        }
-    ],
-    "exited_stocks": [
+            "price": 25.1,
+            "change": 5.02,
+            "exit_date": "2026-12-14"
+        },
         {
             "market": "上市",
             "code": "8996",
@@ -309,20 +341,6 @@
             "price": 110.0,
             "change": 4.76,
             "exit_date": "2026-12-09"
-        },
-        {
-            "market": "上櫃",
-            "code": "5013",
-            "name": "強新",
-            "publish_date": "",
-            "period": "日期未抓取",
-            "reason": "",
-            "level": "5分盤",
-            "end_date": "日期未抓取",
-            "countdown": 0,
-            "price": 42.95,
-            "change": -5.71,
-            "exit_date": "2026-12-07"
         }
     ],
     "etf_stocks": [
