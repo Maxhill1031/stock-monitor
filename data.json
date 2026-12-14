@@ -1,6 +1,45 @@
 {
-    "update_time": "2026-12-14 18:30:37",
+    "update_time": "2026-12-14 23:29:08",
     "disposal_stocks": [
+        {
+            "market": "上市",
+            "code": "2485",
+            "name": "兆赫",
+            "publish_date": "115/12/03",
+            "period": "115/12/04～115/12/14",
+            "reason": "第一次處置",
+            "level": "5分盤",
+            "end_date": "115/12/14",
+            "countdown": 0,
+            "price": 32.4,
+            "change": -1.52
+        },
+        {
+            "market": "上市",
+            "code": "6272",
+            "name": "驊陞",
+            "publish_date": "115/12/07",
+            "period": "115/12/08～115/12/14",
+            "reason": "第一次處置",
+            "level": "5分盤",
+            "end_date": "115/12/14",
+            "countdown": 0,
+            "price": 23.0,
+            "change": -2.95
+        },
+        {
+            "market": "上市",
+            "code": "8466",
+            "name": "美吉吉-KY",
+            "publish_date": "115/12/07",
+            "period": "115/12/08～115/12/14",
+            "reason": "第一次處置",
+            "level": "5分盤",
+            "end_date": "115/12/14",
+            "countdown": 0,
+            "price": 18.9,
+            "change": -1.82
+        },
         {
             "market": "上櫃",
             "code": "1799",
@@ -143,6 +182,32 @@
             "countdown": 0,
             "price": 144.5,
             "change": 8.65
+        },
+        {
+            "market": "上市",
+            "code": "6213",
+            "name": "聯茂",
+            "publish_date": "115/12/07",
+            "period": "115/12/08～115/12/16",
+            "reason": "第二次處置",
+            "level": "20分盤",
+            "end_date": "115/12/16",
+            "countdown": 2,
+            "price": 430.0,
+            "change": -7.13
+        },
+        {
+            "market": "上市",
+            "code": "3051",
+            "name": "力特",
+            "publish_date": "115/12/11",
+            "period": "115/12/14～115/12/18",
+            "reason": "第一次處置",
+            "level": "5分盤",
+            "end_date": "115/12/18",
+            "countdown": 4,
+            "price": 25.1,
+            "change": 5.02
         }
     ],
     "exited_stocks": [
@@ -158,76 +223,6 @@
             "countdown": 0,
             "price": 590.0,
             "change": 3.69,
-            "exit_date": "2026-12-14"
-        },
-        {
-            "market": "上市",
-            "code": "2485",
-            "name": "兆赫",
-            "publish_date": "115/12/03",
-            "period": "115/12/04～115/12/14",
-            "reason": "第一次處置",
-            "level": "5分盤",
-            "end_date": "115/12/14",
-            "countdown": 2,
-            "price": 32.4,
-            "change": -1.52,
-            "exit_date": "2026-12-14"
-        },
-        {
-            "market": "上市",
-            "code": "6272",
-            "name": "驊陞",
-            "publish_date": "115/12/07",
-            "period": "115/12/08～115/12/14",
-            "reason": "第一次處置",
-            "level": "5分盤",
-            "end_date": "115/12/14",
-            "countdown": 2,
-            "price": 23.0,
-            "change": -2.95,
-            "exit_date": "2026-12-14"
-        },
-        {
-            "market": "上市",
-            "code": "8466",
-            "name": "美吉吉-KY",
-            "publish_date": "115/12/07",
-            "period": "115/12/08～115/12/14",
-            "reason": "第一次處置",
-            "level": "5分盤",
-            "end_date": "115/12/14",
-            "countdown": 2,
-            "price": 18.9,
-            "change": -1.82,
-            "exit_date": "2026-12-14"
-        },
-        {
-            "market": "上市",
-            "code": "6213",
-            "name": "聯茂",
-            "publish_date": "115/12/07",
-            "period": "115/12/08～115/12/16",
-            "reason": "第二次處置",
-            "level": "20分盤",
-            "end_date": "115/12/16",
-            "countdown": 4,
-            "price": 430.0,
-            "change": -7.13,
-            "exit_date": "2026-12-14"
-        },
-        {
-            "market": "上市",
-            "code": "3051",
-            "name": "力特",
-            "publish_date": "115/12/11",
-            "period": "115/12/14～115/12/18",
-            "reason": "第一次處置",
-            "level": "5分盤",
-            "end_date": "115/12/18",
-            "countdown": 6,
-            "price": 25.1,
-            "change": 5.02,
             "exit_date": "2026-12-14"
         },
         {
