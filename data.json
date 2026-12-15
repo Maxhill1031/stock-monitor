@@ -1,5 +1,5 @@
 {
-    "update_time": "2026-12-15 05:59:53",
+    "update_time": "2026-12-15 15:54:59",
     "disposal_stocks": [
         {
             "market": "上櫃",
@@ -11,8 +11,8 @@
             "level": "5分盤",
             "end_date": "日期未抓取",
             "countdown": 0,
-            "price": 31.7,
-            "change": 0.0
+            "price": 32.65,
+            "change": 3.0
         },
         {
             "market": "上櫃",
@@ -24,8 +24,8 @@
             "level": "5分盤",
             "end_date": "日期未抓取",
             "countdown": 0,
-            "price": 116.5,
-            "change": 9.91
+            "price": 105.0,
+            "change": -9.87
         },
         {
             "market": "上櫃",
@@ -37,8 +37,8 @@
             "level": "5分盤",
             "end_date": "日期未抓取",
             "countdown": 0,
-            "price": 186.0,
-            "change": 9.73
+            "price": 167.5,
+            "change": -9.95
         },
         {
             "market": "上櫃",
@@ -50,8 +50,8 @@
             "level": "5分盤",
             "end_date": "日期未抓取",
             "countdown": 0,
-            "price": 50.3,
-            "change": 8.17
+            "price": 45.3,
+            "change": -9.94
         },
         {
             "market": "上櫃",
@@ -63,8 +63,8 @@
             "level": "5分盤",
             "end_date": "日期未抓取",
             "countdown": 0,
-            "price": 3400.0,
-            "change": 9.85
+            "price": 3215.0,
+            "change": -5.44
         },
         {
             "market": "上櫃",
@@ -76,8 +76,8 @@
             "level": "5分盤",
             "end_date": "日期未抓取",
             "countdown": 0,
-            "price": 162.5,
-            "change": 3.83
+            "price": 161.0,
+            "change": -0.92
         },
         {
             "market": "上櫃",
@@ -89,8 +89,8 @@
             "level": "5分盤",
             "end_date": "日期未抓取",
             "countdown": 0,
-            "price": 43.0,
-            "change": 2.14
+            "price": 40.25,
+            "change": -6.4
         },
         {
             "market": "上櫃",
@@ -102,8 +102,8 @@
             "level": "5分盤",
             "end_date": "日期未抓取",
             "countdown": 0,
-            "price": 122.5,
-            "change": 9.87
+            "price": 124.0,
+            "change": 1.22
         },
         {
             "market": "上櫃",
@@ -115,8 +115,8 @@
             "level": "5分盤",
             "end_date": "日期未抓取",
             "countdown": 0,
-            "price": 95.0,
-            "change": 1.5
+            "price": 96.2,
+            "change": 1.26
         },
         {
             "market": "上櫃",
@@ -128,8 +128,8 @@
             "level": "5分盤",
             "end_date": "日期未抓取",
             "countdown": 0,
-            "price": 327.5,
-            "change": 9.9
+            "price": 345.0,
+            "change": 5.34
         },
         {
             "market": "上櫃",
@@ -141,8 +141,8 @@
             "level": "5分盤",
             "end_date": "日期未抓取",
             "countdown": 0,
-            "price": 144.5,
-            "change": 8.65
+            "price": 149.5,
+            "change": 3.46
         },
         {
             "market": "上市",
@@ -154,8 +154,8 @@
             "level": "20分盤",
             "end_date": "115/12/16",
             "countdown": 1,
-            "price": 430.0,
-            "change": -7.13
+            "price": 428.0,
+            "change": -0.47
         },
         {
             "market": "上市",
@@ -167,8 +167,8 @@
             "level": "5分盤",
             "end_date": "115/12/18",
             "countdown": 3,
-            "price": 25.1,
-            "change": 5.02
+            "price": 25.4,
+            "change": 1.2
         }
     ],
     "exited_stocks": [
