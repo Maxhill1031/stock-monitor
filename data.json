@@ -1,6 +1,19 @@
 {
-    "update_time": "2026-12-17 19:28:25",
+    "update_time": "2026-12-18 00:53:47",
     "disposal_stocks": [
+        {
+            "market": "上市",
+            "code": "3051",
+            "name": "力特",
+            "publish_date": "115/12/11",
+            "period": "115/12/14～115/12/18",
+            "reason": "第一次處置",
+            "level": "5分盤",
+            "end_date": "115/12/18",
+            "countdown": 0,
+            "price": 27.1,
+            "change": 9.94
+        },
         {
             "market": "上櫃",
             "code": "6241",
@@ -172,19 +185,6 @@
         },
         {
             "market": "上市",
-            "code": "3051",
-            "name": "力特",
-            "publish_date": "115/12/11",
-            "period": "115/12/14～115/12/18",
-            "reason": "第一次處置",
-            "level": "5分盤",
-            "end_date": "115/12/18",
-            "countdown": 1,
-            "price": 27.1,
-            "change": 9.94
-        },
-        {
-            "market": "上市",
             "code": "8046",
             "name": "南電",
             "publish_date": "115/12/15",
@@ -192,7 +192,7 @@
             "reason": "第一次處置",
             "level": "5分盤",
             "end_date": "115/12/22",
-            "countdown": 5,
+            "countdown": 4,
             "price": 539.0,
             "change": 7.16
         },
@@ -200,12 +200,12 @@
             "market": "上市",
             "code": "1795",
             "name": "美時",
-            "publish_date": "*115/12/17",
+            "publish_date": "115/12/17",
             "period": "115/12/18～115/12/24",
             "reason": "第一次處置",
             "level": "5分盤",
             "end_date": "115/12/24",
-            "countdown": 7,
+            "countdown": 6,
             "price": 168.0,
             "change": 9.8
         }
