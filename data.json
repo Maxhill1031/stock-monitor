@@ -1,6 +1,19 @@
 {
-    "update_time": "2026-12-21 20:39:39",
+    "update_time": "2026-12-22 03:55:52",
     "disposal_stocks": [
+        {
+            "market": "上市",
+            "code": "8046",
+            "name": "南電",
+            "publish_date": "115/12/15",
+            "period": "115/12/16～115/12/22",
+            "reason": "第一次處置",
+            "level": "5分盤",
+            "end_date": "115/12/22",
+            "countdown": 0,
+            "price": 519.0,
+            "change": 2.77
+        },
         {
             "market": "上櫃",
             "code": "6590",
@@ -146,19 +159,6 @@
         },
         {
             "market": "上市",
-            "code": "8046",
-            "name": "南電",
-            "publish_date": "115/12/15",
-            "period": "115/12/16～115/12/22",
-            "reason": "第一次處置",
-            "level": "5分盤",
-            "end_date": "115/12/22",
-            "countdown": 1,
-            "price": 519.0,
-            "change": 2.77
-        },
-        {
-            "market": "上市",
             "code": "1795",
             "name": "美時",
             "publish_date": "115/12/17",
@@ -166,7 +166,7 @@
             "reason": "第一次處置",
             "level": "5分盤",
             "end_date": "115/12/24",
-            "countdown": 3,
+            "countdown": 2,
             "price": 172.0,
             "change": -2.55
         },
@@ -179,7 +179,7 @@
             "reason": "第一次處置",
             "level": "5分盤",
             "end_date": "115/12/30",
-            "countdown": 9,
+            "countdown": 8,
             "price": 83.9,
             "change": 7.43
         }
@@ -268,48 +268,6 @@
             "price": 470.5,
             "change": 9.93,
             "exit_date": "2026-12-17"
-        },
-        {
-            "market": "上櫃",
-            "code": "4577",
-            "name": "達航科技",
-            "publish_date": "",
-            "period": "日期未抓取",
-            "reason": "",
-            "level": "5分盤",
-            "end_date": "日期未抓取",
-            "countdown": 0,
-            "price": 88.0,
-            "change": -8.52,
-            "exit_date": "2026-12-16"
-        },
-        {
-            "market": "上櫃",
-            "code": "6690",
-            "name": "安碁資訊",
-            "publish_date": "",
-            "period": "日期未抓取",
-            "reason": "",
-            "level": "5分盤",
-            "end_date": "日期未抓取",
-            "countdown": 0,
-            "price": 315.5,
-            "change": -8.55,
-            "exit_date": "2026-12-16"
-        },
-        {
-            "market": "上櫃",
-            "code": "3441",
-            "name": "聯一光",
-            "publish_date": "",
-            "period": "日期未抓取",
-            "reason": "",
-            "level": "5分盤",
-            "end_date": "日期未抓取",
-            "countdown": 0,
-            "price": 145.0,
-            "change": -3.01,
-            "exit_date": "2026-12-16"
         }
     ],
     "etf_stocks": [
