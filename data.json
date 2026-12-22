@@ -1,19 +1,6 @@
 {
-    "update_time": "2026-12-22 20:26:16",
+    "update_time": "2026-12-23 01:39:33",
     "disposal_stocks": [
-        {
-            "market": "上市",
-            "code": "8046",
-            "name": "南電",
-            "publish_date": "115/12/15",
-            "period": "115/12/16～115/12/22",
-            "reason": "第一次處置",
-            "level": "5分盤",
-            "end_date": "115/12/22",
-            "countdown": 0,
-            "price": 494.0,
-            "change": -4.82
-        },
         {
             "market": "上櫃",
             "code": "4198",
@@ -140,7 +127,7 @@
             "reason": "第一次處置",
             "level": "5分盤",
             "end_date": "115/12/24",
-            "countdown": 2,
+            "countdown": 1,
             "price": 180.5,
             "change": 4.94
         },
@@ -153,12 +140,26 @@
             "reason": "第一次處置",
             "level": "5分盤",
             "end_date": "115/12/30",
-            "countdown": 8,
+            "countdown": 7,
             "price": 83.5,
             "change": -0.48
         }
     ],
     "exited_stocks": [
+        {
+            "market": "上市",
+            "code": "8046",
+            "name": "南電",
+            "publish_date": "115/12/15",
+            "period": "115/12/16～115/12/22",
+            "reason": "第一次處置",
+            "level": "5分盤",
+            "end_date": "115/12/22",
+            "countdown": 0,
+            "price": 494.0,
+            "change": -4.82,
+            "exit_date": "2026-12-23"
+        },
         {
             "market": "上櫃",
             "code": "1799",
@@ -270,20 +271,6 @@
             "price": 167.5,
             "change": -4.29,
             "exit_date": "2026-12-18"
-        },
-        {
-            "market": "上市",
-            "code": "6213",
-            "name": "聯茂",
-            "publish_date": "115/12/07",
-            "period": "115/12/08～115/12/16",
-            "reason": "第二次處置",
-            "level": "20分盤",
-            "end_date": "115/12/16",
-            "countdown": 0,
-            "price": 470.5,
-            "change": 9.93,
-            "exit_date": "2026-12-17"
         }
     ],
     "etf_stocks": [
