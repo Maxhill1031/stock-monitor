@@ -1,5 +1,5 @@
 {
-    "update_time": "2026-12-22 16:33:59",
+    "update_time": "2026-12-22 20:26:16",
     "disposal_stocks": [
         {
             "market": "上市",
@@ -13,6 +13,32 @@
             "countdown": 0,
             "price": 494.0,
             "change": -4.82
+        },
+        {
+            "market": "上櫃",
+            "code": "4198",
+            "name": "欣大健康",
+            "publish_date": "",
+            "period": "日期未抓取",
+            "reason": "",
+            "level": "5分盤",
+            "end_date": "日期未抓取",
+            "countdown": 0,
+            "price": 101.5,
+            "change": 9.61
+        },
+        {
+            "market": "上櫃",
+            "code": "6241",
+            "name": "鑫永洋",
+            "publish_date": "",
+            "period": "日期未抓取",
+            "reason": "",
+            "level": "5分盤",
+            "end_date": "日期未抓取",
+            "countdown": 0,
+            "price": 28.3,
+            "change": -1.05
         },
         {
             "market": "上櫃",
@@ -52,19 +78,6 @@
             "countdown": 0,
             "price": 30.1,
             "change": -1.95
-        },
-        {
-            "market": "上櫃",
-            "code": "6241",
-            "name": "鑫永洋",
-            "publish_date": "",
-            "period": "日期未抓取",
-            "reason": "",
-            "level": "5分盤",
-            "end_date": "日期未抓取",
-            "countdown": 0,
-            "price": 28.3,
-            "change": -1.05
         },
         {
             "market": "上櫃",
