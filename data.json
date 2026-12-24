@@ -1,34 +1,6 @@
 {
-    "update_time": "2026-12-24 20:09:05",
+    "update_time": "2026-12-25 01:25:32",
     "disposal_stocks": [
-        {
-            "market": "上市",
-            "code": "1795",
-            "name": "美時",
-            "publish_date": "115/12/17",
-            "period": "115/12/18～115/12/24",
-            "reason": "第一次處置",
-            "level": "5分盤",
-            "end_date": "115/12/24",
-            "countdown": 0,
-            "price": 183.5,
-            "change": 0.27
-        },
-        {
-            "market": "上市",
-            "code": "6614",
-            "name": "資拓宏宇",
-            "publish_date": "115/12/18",
-            "period": "115/12/21～115/12/30",
-            "reason": "第一次處置",
-            "level": "5分盤",
-            "end_date": "115/12/30",
-            "countdown": 6,
-            "price": 81.2,
-            "change": -4.92
-        }
-    ],
-    "exited_stocks": [
         {
             "market": "上櫃",
             "code": "3259",
@@ -40,8 +12,7 @@
             "end_date": "日期未抓取",
             "countdown": 0,
             "price": 12.15,
-            "change": 9.95,
-            "exit_date": "2026-12-24"
+            "change": 9.95
         },
         {
             "market": "上櫃",
@@ -54,8 +25,7 @@
             "end_date": "日期未抓取",
             "countdown": 0,
             "price": 60.3,
-            "change": 2.38,
-            "exit_date": "2026-12-24"
+            "change": 2.38
         },
         {
             "market": "上櫃",
@@ -68,8 +38,7 @@
             "end_date": "日期未抓取",
             "countdown": 0,
             "price": 118.0,
-            "change": 9.77,
-            "exit_date": "2026-12-24"
+            "change": 9.77
         },
         {
             "market": "上櫃",
@@ -82,8 +51,7 @@
             "end_date": "日期未抓取",
             "countdown": 0,
             "price": 29.15,
-            "change": 2.28,
-            "exit_date": "2026-12-24"
+            "change": 2.28
         },
         {
             "market": "上櫃",
@@ -96,8 +64,7 @@
             "end_date": "日期未抓取",
             "countdown": 0,
             "price": 210.5,
-            "change": -7.68,
-            "exit_date": "2026-12-24"
+            "change": -7.68
         },
         {
             "market": "上櫃",
@@ -110,8 +77,7 @@
             "end_date": "日期未抓取",
             "countdown": 0,
             "price": 221.5,
-            "change": 0.45,
-            "exit_date": "2026-12-24"
+            "change": 0.45
         },
         {
             "market": "上櫃",
@@ -124,8 +90,7 @@
             "end_date": "日期未抓取",
             "countdown": 0,
             "price": 28.75,
-            "change": 6.09,
-            "exit_date": "2026-12-24"
+            "change": 6.09
         },
         {
             "market": "上櫃",
@@ -138,8 +103,7 @@
             "end_date": "日期未抓取",
             "countdown": 0,
             "price": 715.0,
-            "change": 0.42,
-            "exit_date": "2026-12-24"
+            "change": 0.42
         },
         {
             "market": "上櫃",
@@ -152,8 +116,36 @@
             "end_date": "日期未抓取",
             "countdown": 0,
             "price": 71.8,
-            "change": 9.95,
-            "exit_date": "2026-12-24"
+            "change": 9.95
+        },
+        {
+            "market": "上市",
+            "code": "6614",
+            "name": "資拓宏宇",
+            "publish_date": "115/12/18",
+            "period": "115/12/21～115/12/30",
+            "reason": "第一次處置",
+            "level": "5分盤",
+            "end_date": "115/12/30",
+            "countdown": 5,
+            "price": 81.2,
+            "change": -4.92
+        }
+    ],
+    "exited_stocks": [
+        {
+            "market": "上市",
+            "code": "1795",
+            "name": "美時",
+            "publish_date": "115/12/17",
+            "period": "115/12/18～115/12/24",
+            "reason": "第一次處置",
+            "level": "5分盤",
+            "end_date": "115/12/24",
+            "countdown": 0,
+            "price": 183.5,
+            "change": 0.27,
+            "exit_date": "2026-12-25"
         },
         {
             "market": "上櫃",
@@ -280,20 +272,6 @@
             "price": 154.0,
             "change": 10.0,
             "exit_date": "2026-12-21"
-        },
-        {
-            "market": "上市",
-            "code": "3051",
-            "name": "力特",
-            "publish_date": "115/12/11",
-            "period": "115/12/14～115/12/18",
-            "reason": "第一次處置",
-            "level": "5分盤",
-            "end_date": "115/12/18",
-            "countdown": 0,
-            "price": 28.5,
-            "change": 5.17,
-            "exit_date": "2026-12-19"
         }
     ],
     "etf_stocks": [
