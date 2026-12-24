@@ -1,5 +1,5 @@
 {
-    "update_time": "2026-12-24 11:01:04",
+    "update_time": "2026-12-24 15:17:21",
     "disposal_stocks": [
         {
             "market": "上市",
@@ -37,8 +37,8 @@
             "level": "5分盤",
             "end_date": "日期未抓取",
             "countdown": 0,
-            "price": 64.7,
-            "change": 9.85
+            "price": 60.3,
+            "change": 2.38
         },
         {
             "market": "上櫃",
@@ -63,8 +63,8 @@
             "level": "5分盤",
             "end_date": "日期未抓取",
             "countdown": 0,
-            "price": 30.0,
-            "change": 5.26
+            "price": 29.15,
+            "change": 2.28
         },
         {
             "market": "上櫃",
@@ -76,8 +76,8 @@
             "level": "5分盤",
             "end_date": "日期未抓取",
             "countdown": 0,
-            "price": 221.5,
-            "change": -2.85
+            "price": 210.5,
+            "change": -7.68
         },
         {
             "market": "上櫃",
@@ -89,8 +89,8 @@
             "level": "5分盤",
             "end_date": "日期未抓取",
             "countdown": 0,
-            "price": 242.5,
-            "change": 9.98
+            "price": 221.5,
+            "change": 0.45
         },
         {
             "market": "上櫃",
@@ -102,8 +102,8 @@
             "level": "5分盤",
             "end_date": "日期未抓取",
             "countdown": 0,
-            "price": 29.05,
-            "change": 7.2
+            "price": 28.75,
+            "change": 6.09
         },
         {
             "market": "上櫃",
@@ -115,8 +115,8 @@
             "level": "5分盤",
             "end_date": "日期未抓取",
             "countdown": 0,
-            "price": 705.0,
-            "change": -0.98
+            "price": 715.0,
+            "change": 0.42
         },
         {
             "market": "上櫃",
@@ -128,21 +128,8 @@
             "level": "5分盤",
             "end_date": "日期未抓取",
             "countdown": 0,
-            "price": 70.6,
-            "change": 8.12
-        },
-        {
-            "market": "上櫃",
-            "code": "6423",
-            "name": "億而得",
-            "publish_date": "",
-            "period": "日期未抓取",
-            "reason": "",
-            "level": "5分盤",
-            "end_date": "日期未抓取",
-            "countdown": 0,
-            "price": 123.5,
-            "change": 2.92
+            "price": 71.8,
+            "change": 9.95
         },
         {
             "market": "上市",
@@ -154,11 +141,25 @@
             "level": "5分盤",
             "end_date": "115/12/30",
             "countdown": 6,
-            "price": 86.6,
-            "change": 1.41
+            "price": 81.2,
+            "change": -4.92
         }
     ],
     "exited_stocks": [
+        {
+            "market": "上櫃",
+            "code": "6423",
+            "name": "億而得",
+            "publish_date": "",
+            "period": "日期未抓取",
+            "reason": "",
+            "level": "5分盤",
+            "end_date": "日期未抓取",
+            "countdown": 0,
+            "price": 115.5,
+            "change": -3.75,
+            "exit_date": "2026-12-24"
+        },
         {
             "market": "上櫃",
             "code": "6274",
