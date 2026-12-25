@@ -1,5 +1,5 @@
 {
-    "update_time": "2026-12-25 19:57:56",
+    "update_time": "2026-12-26 01:21:53",
     "disposal_stocks": [
         {
             "market": "上櫃",
@@ -127,7 +127,7 @@
             "reason": "第一次處置",
             "level": "5分盤",
             "end_date": "115/12/30",
-            "countdown": 5,
+            "countdown": 4,
             "price": 81.2,
             "change": -4.92
         }
