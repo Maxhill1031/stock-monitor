@@ -1,21 +1,32 @@
 {
-    "update_time": "2026-12-28 21:56:33",
+    "update_time": "2026-12-29 05:05:29",
     "disposal_stocks": [
         {
-            "market": "上市",
-            "code": "6614",
-            "name": "資拓宏宇",
-            "publish_date": "115/12/18",
-            "period": "115/12/21～115/12/30",
-            "reason": "第一次處置",
+            "market": "上櫃",
+            "code": "4198",
+            "name": "欣大健康",
+            "publish_date": "",
+            "period": "日期未抓取",
+            "reason": "",
             "level": "5分盤",
-            "end_date": "115/12/30",
-            "countdown": 2,
-            "price": 73.1,
-            "change": -9.98
-        }
-    ],
-    "exited_stocks": [
+            "end_date": "日期未抓取",
+            "countdown": 0,
+            "price": 122.0,
+            "change": 3.39
+        },
+        {
+            "market": "上櫃",
+            "code": "5212",
+            "name": "凌網",
+            "publish_date": "",
+            "period": "日期未抓取",
+            "reason": "",
+            "level": "5分盤",
+            "end_date": "日期未抓取",
+            "countdown": 0,
+            "price": 78.9,
+            "change": -7.29
+        },
         {
             "market": "上櫃",
             "code": "3259",
@@ -27,8 +38,7 @@
             "end_date": "日期未抓取",
             "countdown": 0,
             "price": 13.35,
-            "change": 9.88,
-            "exit_date": "2026-12-28"
+            "change": 9.88
         },
         {
             "market": "上櫃",
@@ -41,22 +51,7 @@
             "end_date": "日期未抓取",
             "countdown": 0,
             "price": 54.3,
-            "change": -9.95,
-            "exit_date": "2026-12-28"
-        },
-        {
-            "market": "上櫃",
-            "code": "4198",
-            "name": "欣大健康",
-            "publish_date": "",
-            "period": "日期未抓取",
-            "reason": "",
-            "level": "5分盤",
-            "end_date": "日期未抓取",
-            "countdown": 0,
-            "price": 122.0,
-            "change": 3.39,
-            "exit_date": "2026-12-28"
+            "change": -9.95
         },
         {
             "market": "上櫃",
@@ -69,8 +64,7 @@
             "end_date": "日期未抓取",
             "countdown": 0,
             "price": 26.25,
-            "change": -9.95,
-            "exit_date": "2026-12-28"
+            "change": -9.95
         },
         {
             "market": "上櫃",
@@ -83,8 +77,7 @@
             "end_date": "日期未抓取",
             "countdown": 0,
             "price": 189.5,
-            "change": -9.98,
-            "exit_date": "2026-12-28"
+            "change": -9.98
         },
         {
             "market": "上櫃",
@@ -97,8 +90,7 @@
             "end_date": "日期未抓取",
             "countdown": 0,
             "price": 207.5,
-            "change": -6.32,
-            "exit_date": "2026-12-28"
+            "change": -6.32
         },
         {
             "market": "上櫃",
@@ -111,8 +103,7 @@
             "end_date": "日期未抓取",
             "countdown": 0,
             "price": 28.65,
-            "change": -0.35,
-            "exit_date": "2026-12-28"
+            "change": -0.35
         },
         {
             "market": "上櫃",
@@ -125,8 +116,7 @@
             "end_date": "日期未抓取",
             "countdown": 0,
             "price": 680.0,
-            "change": -4.9,
-            "exit_date": "2026-12-28"
+            "change": -4.9
         },
         {
             "market": "上櫃",
@@ -139,9 +129,23 @@
             "end_date": "日期未抓取",
             "countdown": 0,
             "price": 64.7,
-            "change": -9.89,
-            "exit_date": "2026-12-28"
+            "change": -9.89
         },
+        {
+            "market": "上市",
+            "code": "6614",
+            "name": "資拓宏宇",
+            "publish_date": "115/12/18",
+            "period": "115/12/21～115/12/30",
+            "reason": "第一次處置",
+            "level": "5分盤",
+            "end_date": "115/12/30",
+            "countdown": 1,
+            "price": 73.1,
+            "change": -9.98
+        }
+    ],
+    "exited_stocks": [
         {
             "market": "上市",
             "code": "1795",
@@ -169,34 +173,6 @@
             "price": 115.5,
             "change": -3.75,
             "exit_date": "2026-12-24"
-        },
-        {
-            "market": "上櫃",
-            "code": "6274",
-            "name": "台燿",
-            "publish_date": "",
-            "period": "日期未抓取",
-            "reason": "",
-            "level": "5分盤",
-            "end_date": "日期未抓取",
-            "countdown": 0,
-            "price": 509.0,
-            "change": -9.91,
-            "exit_date": "2026-12-23"
-        },
-        {
-            "market": "上市",
-            "code": "8046",
-            "name": "南電",
-            "publish_date": "115/12/15",
-            "period": "115/12/16～115/12/22",
-            "reason": "第一次處置",
-            "level": "5分盤",
-            "end_date": "115/12/22",
-            "countdown": 0,
-            "price": 494.0,
-            "change": -4.82,
-            "exit_date": "2026-12-23"
         }
     ],
     "etf_stocks": [
