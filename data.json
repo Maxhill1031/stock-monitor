@@ -1,6 +1,45 @@
 {
-    "update_time": "2026-12-29 17:12:49",
+    "update_time": "2026-12-29 21:19:42",
     "disposal_stocks": [
+        {
+            "market": "上櫃",
+            "code": "3259",
+            "name": "鑫創",
+            "publish_date": "",
+            "period": "日期未抓取",
+            "reason": "",
+            "level": "5分盤",
+            "end_date": "日期未抓取",
+            "countdown": 0,
+            "price": 13.35,
+            "change": 0.0
+        },
+        {
+            "market": "上櫃",
+            "code": "3664",
+            "name": "安瑞-KY",
+            "publish_date": "",
+            "period": "日期未抓取",
+            "reason": "",
+            "level": "45分盤",
+            "end_date": "日期未抓取",
+            "countdown": 0,
+            "price": 8.31,
+            "change": -2.24
+        },
+        {
+            "market": "上櫃",
+            "code": "4174",
+            "name": "浩鼎",
+            "publish_date": "",
+            "period": "日期未抓取",
+            "reason": "",
+            "level": "5分盤",
+            "end_date": "日期未抓取",
+            "countdown": 0,
+            "price": 171.5,
+            "change": -2.56
+        },
         {
             "market": "上櫃",
             "code": "4198",
@@ -26,19 +65,6 @@
             "countdown": 0,
             "price": 80.4,
             "change": 1.9
-        },
-        {
-            "market": "上櫃",
-            "code": "3259",
-            "name": "鑫創",
-            "publish_date": "",
-            "period": "日期未抓取",
-            "reason": "",
-            "level": "5分盤",
-            "end_date": "日期未抓取",
-            "countdown": 0,
-            "price": 13.35,
-            "change": 0.0
         },
         {
             "market": "上櫃",
@@ -104,6 +130,58 @@
             "countdown": 1,
             "price": 80.4,
             "change": 9.99
+        },
+        {
+            "market": "上市",
+            "code": "7765",
+            "name": "中華資安",
+            "publish_date": "*115/12/29",
+            "period": "115/12/30～116/01/06",
+            "reason": "第一次處置",
+            "level": "5分盤",
+            "end_date": "116/01/06",
+            "countdown": 8,
+            "price": 707.0,
+            "change": 9.95
+        },
+        {
+            "market": "上市",
+            "code": "7823",
+            "name": "奧義賽博-KY創",
+            "publish_date": "*115/12/29",
+            "period": "115/12/30～116/01/06",
+            "reason": "第一次處置",
+            "level": "5分盤",
+            "end_date": "116/01/06",
+            "countdown": 8,
+            "price": 149.5,
+            "change": 9.93
+        },
+        {
+            "market": "上市",
+            "code": "9103",
+            "name": "美德醫療-DR",
+            "publish_date": "*115/12/29",
+            "period": "115/12/30～116/01/06",
+            "reason": "第二次處置",
+            "level": "20分盤",
+            "end_date": "116/01/06",
+            "countdown": 8,
+            "price": 5.12,
+            "change": 0.39
+        },
+        {
+            "market": "上市",
+            "code": "5388",
+            "name": "中磊",
+            "publish_date": "*115/12/29",
+            "period": "115/12/30～116/01/08",
+            "reason": "第一次處置",
+            "level": "5分盤",
+            "end_date": "116/01/08",
+            "countdown": 10,
+            "price": 113.0,
+            "change": 0.44
         }
     ],
     "exited_stocks": [
