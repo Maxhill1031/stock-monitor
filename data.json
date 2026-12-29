@@ -1,5 +1,5 @@
 {
-    "update_time": "2026-12-29 12:34:27",
+    "update_time": "2026-12-29 16:05:12",
     "disposal_stocks": [
         {
             "market": "上櫃",
@@ -11,8 +11,8 @@
             "level": "5分盤",
             "end_date": "日期未抓取",
             "countdown": 0,
-            "price": 111.0,
-            "change": -9.02
+            "price": 121.5,
+            "change": 0.41
         },
         {
             "market": "上櫃",
@@ -24,8 +24,8 @@
             "level": "5分盤",
             "end_date": "日期未抓取",
             "countdown": 0,
-            "price": 78.3,
-            "change": -0.76
+            "price": 80.4,
+            "change": 0.75
         },
         {
             "market": "上櫃",
@@ -38,7 +38,7 @@
             "end_date": "日期未抓取",
             "countdown": 0,
             "price": 13.35,
-            "change": 0.0
+            "change": -8.87
         },
         {
             "market": "上櫃",
@@ -50,8 +50,8 @@
             "level": "5分盤",
             "end_date": "日期未抓取",
             "countdown": 0,
-            "price": 57.2,
-            "change": 5.34
+            "price": 59.6,
+            "change": 9.56
         },
         {
             "market": "上櫃",
@@ -63,8 +63,8 @@
             "level": "5分盤",
             "end_date": "日期未抓取",
             "countdown": 0,
-            "price": 27.05,
-            "change": 3.05
+            "price": 25.5,
+            "change": -7.27
         },
         {
             "market": "上櫃",
@@ -77,33 +77,7 @@
             "end_date": "日期未抓取",
             "countdown": 0,
             "price": 208.0,
-            "change": 9.76
-        },
-        {
-            "market": "上櫃",
-            "code": "8272",
-            "name": "全景軟體",
-            "publish_date": "",
-            "period": "日期未抓取",
-            "reason": "",
-            "level": "5分盤",
-            "end_date": "日期未抓取",
-            "countdown": 0,
-            "price": 228.0,
-            "change": 9.88
-        },
-        {
-            "market": "上櫃",
-            "code": "8932",
-            "name": "智通*",
-            "publish_date": "",
-            "period": "日期未抓取",
-            "reason": "",
-            "level": "5分盤",
-            "end_date": "日期未抓取",
-            "countdown": 0,
-            "price": 29.2,
-            "change": 1.92
+            "change": 7.22
         },
         {
             "market": "上櫃",
@@ -115,21 +89,8 @@
             "level": "5分盤",
             "end_date": "日期未抓取",
             "countdown": 0,
-            "price": 714.0,
-            "change": 5.0
-        },
-        {
-            "market": "上櫃",
-            "code": "3564",
-            "name": "其陽",
-            "publish_date": "",
-            "period": "日期未抓取",
-            "reason": "",
-            "level": "5分盤",
-            "end_date": "日期未抓取",
-            "countdown": 0,
-            "price": 59.9,
-            "change": -7.42
+            "price": 748.0,
+            "change": 8.25
         },
         {
             "market": "上市",
@@ -141,11 +102,53 @@
             "level": "5分盤",
             "end_date": "115/12/30",
             "countdown": 1,
-            "price": 79.1,
-            "change": 8.21
+            "price": 80.4,
+            "change": 11.36
         }
     ],
     "exited_stocks": [
+        {
+            "market": "上櫃",
+            "code": "8272",
+            "name": "全景軟體",
+            "publish_date": "",
+            "period": "日期未抓取",
+            "reason": "",
+            "level": "5分盤",
+            "end_date": "日期未抓取",
+            "countdown": 0,
+            "price": 228.0,
+            "change": 13.15,
+            "exit_date": "2026-12-29"
+        },
+        {
+            "market": "上櫃",
+            "code": "8932",
+            "name": "智通*",
+            "publish_date": "",
+            "period": "日期未抓取",
+            "reason": "",
+            "level": "5分盤",
+            "end_date": "日期未抓取",
+            "countdown": 0,
+            "price": 28.95,
+            "change": 3.02,
+            "exit_date": "2026-12-29"
+        },
+        {
+            "market": "上櫃",
+            "code": "3564",
+            "name": "其陽",
+            "publish_date": "",
+            "period": "日期未抓取",
+            "reason": "",
+            "level": "5分盤",
+            "end_date": "日期未抓取",
+            "countdown": 0,
+            "price": 60.4,
+            "change": 0.5,
+            "exit_date": "2026-12-29"
+        },
         {
             "market": "上市",
             "code": "1795",
