@@ -1,6 +1,19 @@
 {
-    "update_time": "2026-12-29 21:19:42",
+    "update_time": "2026-12-30 02:16:01",
     "disposal_stocks": [
+        {
+            "market": "上市",
+            "code": "6614",
+            "name": "資拓宏宇",
+            "publish_date": "115/12/18",
+            "period": "115/12/21～115/12/30",
+            "reason": "第一次處置",
+            "level": "5分盤",
+            "end_date": "115/12/30",
+            "countdown": 0,
+            "price": 80.4,
+            "change": 9.99
+        },
         {
             "market": "上櫃",
             "code": "3259",
@@ -120,27 +133,14 @@
         },
         {
             "market": "上市",
-            "code": "6614",
-            "name": "資拓宏宇",
-            "publish_date": "115/12/18",
-            "period": "115/12/21～115/12/30",
-            "reason": "第一次處置",
-            "level": "5分盤",
-            "end_date": "115/12/30",
-            "countdown": 1,
-            "price": 80.4,
-            "change": 9.99
-        },
-        {
-            "market": "上市",
             "code": "7765",
             "name": "中華資安",
-            "publish_date": "*115/12/29",
+            "publish_date": "115/12/29",
             "period": "115/12/30～116/01/06",
             "reason": "第一次處置",
             "level": "5分盤",
             "end_date": "116/01/06",
-            "countdown": 8,
+            "countdown": 7,
             "price": 707.0,
             "change": 9.95
         },
@@ -148,12 +148,12 @@
             "market": "上市",
             "code": "7823",
             "name": "奧義賽博-KY創",
-            "publish_date": "*115/12/29",
+            "publish_date": "115/12/29",
             "period": "115/12/30～116/01/06",
             "reason": "第一次處置",
             "level": "5分盤",
             "end_date": "116/01/06",
-            "countdown": 8,
+            "countdown": 7,
             "price": 149.5,
             "change": 9.93
         },
@@ -161,12 +161,12 @@
             "market": "上市",
             "code": "9103",
             "name": "美德醫療-DR",
-            "publish_date": "*115/12/29",
+            "publish_date": "115/12/29",
             "period": "115/12/30～116/01/06",
             "reason": "第二次處置",
             "level": "20分盤",
             "end_date": "116/01/06",
-            "countdown": 8,
+            "countdown": 7,
             "price": 5.12,
             "change": 0.39
         },
@@ -174,12 +174,12 @@
             "market": "上市",
             "code": "5388",
             "name": "中磊",
-            "publish_date": "*115/12/29",
+            "publish_date": "115/12/29",
             "period": "115/12/30～116/01/08",
             "reason": "第一次處置",
             "level": "5分盤",
             "end_date": "116/01/08",
-            "countdown": 10,
+            "countdown": 9,
             "price": 113.0,
             "change": 0.44
         }
@@ -240,20 +240,6 @@
             "price": 183.5,
             "change": 0.27,
             "exit_date": "2026-12-25"
-        },
-        {
-            "market": "上櫃",
-            "code": "6423",
-            "name": "億而得",
-            "publish_date": "",
-            "period": "日期未抓取",
-            "reason": "",
-            "level": "5分盤",
-            "end_date": "日期未抓取",
-            "countdown": 0,
-            "price": 115.5,
-            "change": -3.75,
-            "exit_date": "2026-12-24"
         }
     ],
     "etf_stocks": [
