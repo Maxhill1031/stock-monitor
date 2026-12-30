@@ -1,5 +1,5 @@
 {
-    "update_time": "2026-12-30 11:16:33",
+    "update_time": "2026-12-30 15:48:05",
     "disposal_stocks": [
         {
             "market": "上市",
@@ -24,8 +24,8 @@
             "level": "5分盤",
             "end_date": "日期未抓取",
             "countdown": 0,
-            "price": 13.35,
-            "change": 0.0
+            "price": 14.2,
+            "change": 6.37
         },
         {
             "market": "上櫃",
@@ -37,8 +37,8 @@
             "level": "45分盤",
             "end_date": "日期未抓取",
             "countdown": 0,
-            "price": 9.0,
-            "change": 8.3
+            "price": 9.14,
+            "change": 9.99
         },
         {
             "market": "上櫃",
@@ -50,8 +50,8 @@
             "level": "5分盤",
             "end_date": "日期未抓取",
             "countdown": 0,
-            "price": 161.5,
-            "change": -5.83
+            "price": 154.5,
+            "change": -9.91
         },
         {
             "market": "上櫃",
@@ -63,8 +63,8 @@
             "level": "5分盤",
             "end_date": "日期未抓取",
             "countdown": 0,
-            "price": 115.5,
-            "change": -4.94
+            "price": 113.0,
+            "change": -7.0
         },
         {
             "market": "上櫃",
@@ -106,32 +106,6 @@
             "change": 10.0
         },
         {
-            "market": "上櫃",
-            "code": "6590",
-            "name": "普鴻",
-            "publish_date": "",
-            "period": "日期未抓取",
-            "reason": "",
-            "level": "5分盤",
-            "end_date": "日期未抓取",
-            "countdown": 0,
-            "price": 228.5,
-            "change": 9.86
-        },
-        {
-            "market": "上櫃",
-            "code": "7717",
-            "name": "萊德光電-KY",
-            "publish_date": "",
-            "period": "日期未抓取",
-            "reason": "",
-            "level": "5分盤",
-            "end_date": "日期未抓取",
-            "countdown": 0,
-            "price": 692.0,
-            "change": -7.49
-        },
-        {
             "market": "上市",
             "code": "7765",
             "name": "中華資安",
@@ -167,8 +141,8 @@
             "level": "20分盤",
             "end_date": "116/01/06",
             "countdown": 7,
-            "price": 5.12,
-            "change": 0.0
+            "price": 5.03,
+            "change": -1.76
         },
         {
             "market": "上市",
@@ -180,11 +154,39 @@
             "level": "5分盤",
             "end_date": "116/01/08",
             "countdown": 9,
-            "price": 113.0,
-            "change": 0.0
+            "price": 112.5,
+            "change": -0.44
         }
     ],
     "exited_stocks": [
+        {
+            "market": "上櫃",
+            "code": "6590",
+            "name": "普鴻",
+            "publish_date": "",
+            "period": "日期未抓取",
+            "reason": "",
+            "level": "5分盤",
+            "end_date": "日期未抓取",
+            "countdown": 0,
+            "price": 228.5,
+            "change": 9.86,
+            "exit_date": "2026-12-30"
+        },
+        {
+            "market": "上櫃",
+            "code": "7717",
+            "name": "萊德光電-KY",
+            "publish_date": "",
+            "period": "日期未抓取",
+            "reason": "",
+            "level": "5分盤",
+            "end_date": "日期未抓取",
+            "countdown": 0,
+            "price": 677.0,
+            "change": -9.49,
+            "exit_date": "2026-12-30"
+        },
         {
             "market": "上櫃",
             "code": "8272",
