@@ -1,19 +1,6 @@
 {
-    "update_time": "2027-01-01 11:33:23",
+    "update_time": "2027-01-01 16:01:13",
     "disposal_stocks": [
-        {
-            "market": "上櫃",
-            "code": "6733",
-            "name": "博晟生醫",
-            "publish_date": "",
-            "period": "日期未抓取",
-            "reason": "",
-            "level": "5分盤",
-            "end_date": "日期未抓取",
-            "countdown": 0,
-            "price": 29.0,
-            "change": -3.01
-        },
         {
             "market": "上櫃",
             "code": "5353",
@@ -185,6 +172,20 @@
         }
     ],
     "exited_stocks": [
+        {
+            "market": "上櫃",
+            "code": "6733",
+            "name": "博晟生醫",
+            "publish_date": "",
+            "period": "日期未抓取",
+            "reason": "",
+            "level": "5分盤",
+            "end_date": "日期未抓取",
+            "countdown": 0,
+            "price": 29.0,
+            "change": -3.01,
+            "exit_date": "2027-01-01"
+        },
         {
             "market": "上櫃",
             "code": "6241",
